@@ -1,3 +1,5 @@
 https://nowgg.me/roblox/
 
-replit.com
+https://replit.com
+
+https://now.gg
